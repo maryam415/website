@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My First Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Welcome to My Website</h1>
+<p>This website is deployed on Netlify</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<h2>About Us</h2>
+<p>This is my first website created for deployment using Git and Netlify.</p>
+</section>
+
+<section>
+<h2>Our Services</h2>
+<ul>
+<li>Web Design</li>
+<li>Web Development</li>
+<li>AI Projects</li>
+</ul>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: example@gmail.com</p>
+</section>
+
+<footer>
+<p>© 2026 My Website</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
